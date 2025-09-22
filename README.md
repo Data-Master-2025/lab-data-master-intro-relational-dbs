@@ -35,9 +35,15 @@ Reflexionar sobre cómo se organizan los datos en el mundo real y comenzar a pen
 
 2. Responde:
    - ¿Qué información parece repetirse?
+     NOMBRE_EMPLEADO, NOM_DEPTO, NOM_PROYECTO
    - ¿Qué datos podrían separarse en distintas tablas?
+     Empleados, departamento y proyectos
    - ¿Qué columnas podrían servir como identificadores únicos (claves primarias)?
+   ID_Empleado
    - ¿Qué relaciones ves entre los datos?
+ID_  mpleado -> Primary Key
+NOM_DEPTO -> Foreign code
+NOM_PROYECTO-> Foreign code
 
 > ✅ **Entregable**: Esquema escrito a mano o digital con las entidades detectadas y relaciones sugeridas (puedes usar [https://dbdiagram.io](https://dbdiagram.io)).
 
@@ -60,6 +66,10 @@ Reflexionar sobre cómo se organizan los datos en el mundo real y comenzar a pen
 - Un empleado puede estar en varios proyectos. Un proyecto puede tener varios empleados. (M:N → tabla intermedia)
 
 > ✅ **Entregable**: Diagrama ERD
+
+<img width="795" height="534" alt="Untitled (1)" src="https://github.com/user-attachments/assets/7e9bf924-20b4-4fa9-ab0e-8fcc41458960" />
+
+
 
 ## 🛠️ Desafío 3 – Crear modelo en Snowflake
 
